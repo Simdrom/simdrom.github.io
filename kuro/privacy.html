@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kuro privacy policy</title>
+  <meta name="description" content="What data Kuro uses, where it is kept and how to remove it.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <p class="mark" aria-hidden="true"><a href="./" style="text-decoration:none;color:inherit">黒</a></p>
+  <h1>Kuro privacy policy</h1>
+  <p class="lead">Last updated: 26 November 2026</p>
+  <nav class="langs" aria-label="Language">
+    <a href="#en" lang="en">English</a>
+    <a href="#es" lang="es">Español</a>
+    <a href="./">Kuro</a>
+  </nav>
+
+  <section id="en" lang="en">
+    <p>Kuro is a desktop app for Windows that tracks the anime you watch and the manga you read. It is developed by Simdrom as an independent project. This policy explains what data Kuro uses, where it is kept and how to remove it.</p>
+
+    <div class="card">
+      <p><strong>In short:</strong> Kuro has no server of its own, no analytics and no ads. Your data stays on your computer, apart from what you send to the services you choose to connect. Nobody but you can read it.</p>
+    </div>
+
+    <h2>Data kept on your computer</h2>
+    <ul>
+      <li>Your lists, progress and settings, in <code>%LOCALAPPDATA%\Kuro</code>.</li>
+      <li>Sign-in tokens for the services you connect, in the Windows Credential Manager. They are never written to other files or to logs.</li>
+      <li>Backups and the calendar <code>.ics</code> file, only if you turn them on, in the folders you choose.</li>
+    </ul>
+
+    <h2>Services Kuro talks to</h2>
+    <p>Kuro connects directly from your computer to these services, and only to do what you ask:</p>
+    <ul>
+      <li><strong>AniList</strong> and <strong>MyAnimeList</strong>: to read and update your list, if you sign in, and to look up titles.</li>
+      <li><strong>Jikan</strong>, <strong>AnimeThemes</strong> and <strong>Apple Music search</strong>: to show title details and theme songs. No account or personal data is sent.</li>
+      <li><strong>Crunchyroll</strong>, only if you connect it in Kioku: to read your watch history. Your password is typed into Crunchyroll's own page and never reaches Kuro.</li>
+      <li><strong>Google</strong>, only if you connect Google Calendar, as described below.</li>
+    </ul>
+    <p>Netflix and Prime Video history files that you import are read on your computer; nothing is sent to Netflix or Amazon.</p>
+
+    <h2>Google user data</h2>
+    <p>Connecting Google Calendar is optional. When you do, Kuro asks for these permissions:</p>
+    <ul>
+      <li><code>openid</code> and <code>email</code>: to show which Google account is connected. The email address is kept on your computer and shown only to you.</li>
+      <li><code>calendar.app.created</code>: to create one calendar called “Kuro” and manage the events in it. This permission only reaches calendars that Kuro created; Kuro cannot see, read or change your other calendars or events.</li>
+    </ul>
+    <p>In that calendar, Kuro writes one event per upcoming episode, with the series title, the episode, the air time and a link to the title's page. It reads the events of that calendar back only to keep them up to date.</p>
+    <p>Kuro does not sell Google user data, does not share or transfer it to anyone, does not use it for advertising and does not use it to train AI models. No person reads it. Kuro's use and transfer of information received from Google APIs adheres to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements.</p>
+
+    <h2>Removing your data</h2>
+    <ul>
+      <li><strong>Sign out</strong> of Google in Kuro's settings: Kuro revokes its access at Google and deletes its tokens. You can also remove Kuro at <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>.</li>
+      <li>Delete the “Kuro” calendar in Google Calendar to remove its events.</li>
+      <li>Uninstall Kuro and tick <em>Also delete my lists, settings and sessions</em> to remove everything it kept on your computer.</li>
+    </ul>
+
+    <h2>Children</h2>
+    <p>Kuro is not directed at children under 13 and does not knowingly collect their data.</p>
+
+    <h2>Changes</h2>
+    <p>If this policy changes, the new version will be published on this page with a new date.</p>
+
+    <h2>Contact</h2>
+    <p>Questions about this policy: <a href="https://github.com/Simdrom">github.com/Simdrom</a>.</p>
+  </section>
+
+  <hr>
+
+  <section id="es" lang="es">
+    <h2>Política de privacidad de Kuro</h2>
+    <p class="lead">Última actualización: 26 de noviembre de 2026</p>
+    <p>Kuro es una app de escritorio para Windows que lleva la cuenta del anime que ves y el manga que lees. La desarrolla Simdrom como proyecto independiente. Esta política explica qué datos usa Kuro, dónde se guardan y cómo borrarlos.</p>
+
+    <div class="card">
+      <p><strong>En resumen:</strong> Kuro no tiene servidor propio, ni analíticas ni anuncios. Tus datos se quedan en tu ordenador, salvo lo que envías a los servicios que decides conectar. Nadie más que tú puede leerlos.</p>
+    </div>
+
+    <h3>Datos que se guardan en tu ordenador</h3>
+    <ul>
+      <li>Tus listas, tu progreso y tus ajustes, en <code>%LOCALAPPDATA%\Kuro</code>.</li>
+      <li>Los tokens de inicio de sesión de los servicios que conectas, en el Administrador de credenciales de Windows. Nunca se escriben en otros archivos ni en registros.</li>
+      <li>Las copias de seguridad y el archivo <code>.ics</code> del calendario, solo si los activas, en las carpetas que elijas.</li>
+    </ul>
+
+    <h3>Servicios con los que habla Kuro</h3>
+    <p>Kuro se conecta directamente desde tu ordenador a estos servicios, y solo para hacer lo que le pides:</p>
+    <ul>
+      <li><strong>AniList</strong> y <strong>MyAnimeList</strong>: para leer y actualizar tu lista, si inicias sesión, y para buscar títulos.</li>
+      <li><strong>Jikan</strong>, <strong>AnimeThemes</strong> y <strong>la búsqueda de Apple Music</strong>: para mostrar detalles de los títulos y sus canciones. No se envía ninguna cuenta ni dato personal.</li>
+      <li><strong>Crunchyroll</strong>, solo si lo conectas en Kioku: para leer tu historial. Tu contraseña se escribe en la propia página de Crunchyroll y nunca llega a Kuro.</li>
+      <li><strong>Google</strong>, solo si conectas Google Calendar, como se explica abajo.</li>
+    </ul>
+    <p>Los historiales de Netflix y Prime Video que importas se leen en tu ordenador; no se envía nada a Netflix ni a Amazon.</p>
+
+    <h3>Datos de usuario de Google</h3>
+    <p>Conectar Google Calendar es opcional. Si lo haces, Kuro pide estos permisos:</p>
+    <ul>
+      <li><code>openid</code> y <code>email</code>: para mostrar qué cuenta de Google está conectada. El correo se guarda en tu ordenador y solo lo ves tú.</li>
+      <li><code>calendar.app.created</code>: para crear un calendario llamado “Kuro” y gestionar sus eventos. Este permiso solo alcanza los calendarios que creó Kuro; Kuro no puede ver, leer ni cambiar tus otros calendarios ni eventos.</li>
+    </ul>
+    <p>En ese calendario, Kuro escribe un evento por cada próximo episodio, con el título de la serie, el episodio, la hora de emisión y un enlace a la página del título. Solo vuelve a leer los eventos de ese calendario para mantenerlos al día.</p>
+    <p>Kuro no vende los datos de usuario de Google, no los comparte ni los transfiere a nadie, no los usa para publicidad ni para entrenar modelos de IA. Ninguna persona los lee. El uso y la transferencia que hace Kuro de la información recibida de las API de Google cumplen la <a href="https://developers.google.com/terms/api-services-user-data-policy">Política de datos de usuario de los servicios de API de Google</a>, incluidos los requisitos de uso limitado.</p>
+
+    <h3>Borrar tus datos</h3>
+    <ul>
+      <li><strong>Cierra sesión</strong> de Google en los ajustes de Kuro: Kuro revoca su acceso en Google y borra sus tokens. También puedes quitar a Kuro en <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>.</li>
+      <li>Borra el calendario “Kuro” en Google Calendar para eliminar sus eventos.</li>
+      <li>Desinstala Kuro y marca <em>Borrar también mis listas, ajustes y sesiones</em> para eliminar todo lo que guardó en tu ordenador.</li>
+    </ul>
+
+    <h3>Menores</h3>
+    <p>Kuro no está dirigido a menores de 13 años y no recoge sus datos a sabiendas.</p>
+
+    <h3>Cambios</h3>
+    <p>Si esta política cambia, la nueva versión se publicará en esta página con una fecha nueva.</p>
+
+    <h3>Contacto</h3>
+    <p>Preguntas sobre esta política: <a href="https://github.com/Simdrom">github.com/Simdrom</a>.</p>
+  </section>
+</main>
+</body>
+</html>
