@@ -3,65 +3,268 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Kuro</title>
-  <meta name="description" content="Kuro is an unofficial anime and manga tracker for Windows.">
+  <title>Kuro · Anime and manga tracker for Windows</title>
+  <meta name="description" content="Kuro is a free, unofficial anime and manga tracker for Windows. It works with AniList and MyAnimeList, or with a list that stays on your computer.">
+  <link rel="canonical" href="https://simdrom.github.io/kuro/">
+  <link rel="alternate" hreflang="en" href="https://simdrom.github.io/kuro/">
+  <link rel="alternate" hreflang="es" href="https://simdrom.github.io/kuro/es.html">
+  <link rel="icon" type="image/png" sizes="32x32" href="img/favicon-32.png">
+  <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Kuro · Anime and manga tracker for Windows">
+  <meta property="og:description" content="Your AniList or MyAnimeList list on the Windows desktop: calendar, widget, statistics, friends and Kioku.">
+  <meta property="og:url" content="https://simdrom.github.io/kuro/">
+  <meta property="og:image" content="https://simdrom.github.io/kuro/img/list-and-detail.webp">
+  <meta name="twitter:card" content="summary_large_image">
   <link rel="stylesheet" href="style.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "Kuro",
+    "operatingSystem": "Windows",
+    "applicationCategory": "EntertainmentApplication",
+    "description": "Unofficial anime and manga tracker for Windows, for AniList, MyAnimeList or a list kept on your computer.",
+    "url": "https://simdrom.github.io/kuro/",
+    "downloadUrl": "https://github.com/Simdrom/kuro/releases/latest",
+    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "EUR" },
+    "author": { "@type": "Person", "name": "Simdrom", "url": "https://github.com/Simdrom" }
+  }
+  </script>
 </head>
-<body>
+<body class="home">
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="./"><img src="img/favicon-32.png" alt="" width="28" height="28">Kuro</a>
+    <nav aria-label="Main">
+      <a class="opt" href="#features">Features</a>
+      <a class="opt" href="#tour">Tour</a>
+      <a href="#download">Download</a>
+      <a class="opt" href="#privacy">Privacy</a>
+      <a href="https://github.com/Simdrom/kuro">GitHub</a>
+      <a href="es.html" lang="es" hreflang="es">Español</a>
+    </nav>
+  </div>
+</header>
+
 <main>
-  <p class="mark" aria-hidden="true">黒</p>
-  <h1>Kuro</h1>
-  <p class="lead">An unofficial anime and manga tracker for Windows.</p>
-  <nav class="langs" aria-label="Language">
-    <a href="#en" lang="en">English</a>
-    <a href="#es" lang="es">Español</a>
-    <a href="privacy.html">Privacy policy</a>
-  </nav>
-
-  <section id="en" lang="en">
-    <p><em>Kuro</em> is Japanese for black, like the ink of manga. It is a desktop app that keeps track of the anime you watch and the manga you read, with your AniList or MyAnimeList account or with a list that stays on your computer.</p>
-    <ul>
-      <li>Update your progress, browse seasons and see what airs next.</li>
-      <li>A desktop widget with the next episodes and a +1 button.</li>
-      <li>Kioku marks as watched what you saw on streaming platforms, after you review every change.</li>
-      <li>A calendar of upcoming episodes, as an <code>.ics</code> file or in a Google Calendar of its own.</li>
-      <li>Automatic backups, reminders and a weekly summary.</li>
-    </ul>
-
-    <h2>Google Calendar</h2>
-    <p>If you choose to, Kuro can sign in to Google and keep a calendar called “Kuro” with the next episode of everything you watch or plan to watch. It only asks for access to calendars it creates itself, and never sees your other calendars or events. The <a href="privacy.html">privacy policy</a> explains exactly what it uses.</p>
-
-    <h2>No analytics, no ads</h2>
-    <p>Kuro has no server of its own. Your lists and settings stay on your computer, and sign-in tokens are kept in the Windows Credential Manager.</p>
-
-    <p>Kuro is an independent project, not affiliated with AniList, MyAnimeList, Crunchyroll or Google.</p>
+  <section class="hero">
+    <div class="wrap">
+      <img class="icon" src="img/kuro-mark.png" alt="" width="88" height="88">
+      <h1>Kuro 黒</h1>
+      <p class="lead">Your anime and manga list, on the Windows desktop. Works with AniList and MyAnimeList, or with a list that never leaves your computer.</p>
+      <div class="actions">
+        <a class="btn primary js-setup" href="https://github.com/Simdrom/kuro/releases/latest">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0-5-5m5 5 5-5M4 21h16"/></svg>
+          Download for Windows
+        </a>
+        <a class="btn" href="https://github.com/Simdrom/kuro">View on GitHub</a>
+      </div>
+      <p class="meta"><span class="js-version">Latest release</span> · Free · Windows x64 · No administrator rights · No analytics, no ads</p>
+      <figure class="hero-shot">
+        <img class="shot" src="img/list-and-detail.webp" width="1426" height="1000" alt="Kuro with My Anime in cards and a title open in the detail panel beside it">
+        <figcaption>Every screenshot uses invented titles, so no cover art appears.</figcaption>
+      </figure>
+    </div>
   </section>
 
-  <hr>
-
-  <section id="es" lang="es">
-    <h2>Kuro en español</h2>
-    <p><em>Kuro</em> significa negro en japonés, como la tinta del manga. Es una app de escritorio para llevar la cuenta del anime que ves y el manga que lees, con tu cuenta de AniList o MyAnimeList o con una lista que se queda en tu ordenador.</p>
-    <ul>
-      <li>Actualiza tu progreso, explora las temporadas y mira qué se emite después.</li>
-      <li>Un widget de escritorio con los próximos episodios y un botón +1.</li>
-      <li>Kioku marca como visto lo que viste en plataformas de streaming, después de que revises cada cambio.</li>
-      <li>Un calendario de próximos episodios, como archivo <code>.ics</code> o en un calendario propio de Google Calendar.</li>
-      <li>Copias de seguridad automáticas, recordatorios y un resumen semanal.</li>
-    </ul>
-
-    <h3>Google Calendar</h3>
-    <p>Si tú lo eliges, Kuro puede iniciar sesión en Google y mantener un calendario llamado “Kuro” con el próximo episodio de todo lo que ves o piensas ver. Solo pide acceso a los calendarios que crea él mismo, y nunca ve tus otros calendarios ni eventos. La <a href="privacy.html#es">política de privacidad</a> explica exactamente qué usa.</p>
-
-    <h3>Sin analíticas ni anuncios</h3>
-    <p>Kuro no tiene servidor propio. Tus listas y ajustes se quedan en tu ordenador, y los tokens de inicio de sesión se guardan en el Administrador de credenciales de Windows.</p>
-
-    <p>Kuro es un proyecto independiente, sin relación con AniList, MyAnimeList, Crunchyroll ni Google.</p>
+  <section class="band alt" id="features">
+    <div class="wrap">
+      <h2>Everything your list needs</h2>
+      <p class="lead"><em>Kuro</em> is Japanese for black, like the ink of manga. One small native program that keeps track of what you watch and read.</p>
+      <div class="grid">
+        <div class="feat"><h3>Your list, where you want it</h3><p>Sign in to AniList or MyAnimeList and every change is sent at once, and retried while offline. Or keep a list that never leaves this computer.</p></div>
+        <div class="feat"><h3>Anime and manga</h3><p>Episodes, or volumes and chapters, with status, score, dates, rewatches, notes and your own custom lists or tags.</p></div>
+        <div class="feat"><h3>Undo anything</h3><p>Every change made in the window, from one episode to a removal, shows a message with Undo that puts the title back as it was.</p></div>
+        <div class="feat"><h3>Made for the desktop</h3><p>A sidebar or tab bar, a detail panel beside the list, cards, table and posters layouts, and a Ctrl+K palette.</p></div>
+        <div class="feat"><h3>Know what airs next</h3><p>The next episode and how far behind you are, a calendar that points out delays and breaks, and Windows notifications with a button to mark the episode.</p></div>
+        <div class="feat"><h3>Discover</h3><p>Seasonal charts, rankings and search across the whole catalogue, with where each title streams and its openings and endings.</p></div>
+        <div class="feat"><h3>Friends</h3><p>See what friends are watching, how alike your tastes are, the titles you share, and what they loved that is not in your list yet.</p></div>
+        <div class="feat"><h3>Statistics</h3><p>Days watched, how your scores spread, your median, your genres and studios, formats and the titles you completed each year.</p></div>
+        <div class="feat"><h3>Kioku</h3><p>Marks as watched what you watched on Crunchyroll, Netflix or Prime Video, after you review every change.</p></div>
+        <div class="feat"><h3>Works on its own</h3><p>Desktop widget, binge sessions, daily or weekly backups, background sync, reminders and <code>kuro://</code> links for a Stream Deck.</p></div>
+        <div class="feat"><h3>Your way</h3><p>System, light, dark and pure black themes, in English, Spanish, French, German, Italian, Norwegian and Korean.</p></div>
+        <div class="feat"><h3>Small and private</h3><p>Native Rust, no analytics and no ads. Sign-in tokens live in the Windows Credential Manager.</p></div>
+      </div>
+    </div>
   </section>
 
-  <footer>
-    <p><a href="privacy.html">Privacy policy</a> · <a href="privacy.html#es">Política de privacidad</a> · <a href="https://github.com/Simdrom">Simdrom on GitHub</a></p>
-  </footer>
+  <section class="band" id="tour">
+    <div class="wrap">
+      <h2>A tour of Kuro</h2>
+      <p class="lead">From the list you open every day to the corners you find later.</p>
+      <div class="tour">
+
+        <div class="row">
+          <div class="text">
+            <h3>Your lists</h3>
+            <p><strong>My Anime</strong> and <strong>My Manga</strong> group titles by status, with your progress, the average score and yours, and, while a title airs, the next episode and how many you are behind. <strong>+ Ep</strong> marks the next one.</p>
+            <p>Search, filter, sort, see what you changed recently, and switch between cards, table and posters. Put titles in your own lists, such as <em>To rewatch</em> or <em>Cozy</em>.</p>
+          </div>
+          <div class="pair">
+            <img class="shot" src="img/list-table.webp" width="1426" height="1000" loading="lazy" alt="Table layout with progress, scores and the next episode">
+            <img class="shot" src="img/list-posters-light.webp" width="1240" height="820" loading="lazy" alt="Posters layout in the light theme, with the tab bar on top">
+          </div>
+        </div>
+
+        <div class="row flip">
+          <div class="text">
+            <h3>A title, up close</h3>
+            <p>Score, rank and popularity, your progress with − and +, the synopsis, streaming platforms, related titles, characters, staff, reviews, recommendations, and openings and endings. <strong>Complete series overview</strong> puts every season, film and special of a franchise in order.</p>
+            <p>The editor covers status, progress, score, dates, rewatches and notes. <strong>Start binge session</strong> opens a small always-on-top window to mark episodes while you watch, and a narrow window still works snapped to a quarter of the screen.</p>
+          </div>
+          <div class="pair tall">
+            <img class="shot" src="img/editor.webp" width="1240" height="820" loading="lazy" alt="The editor: status, episodes, score, dates, rewatching and notes">
+            <img class="shot" src="img/narrow.webp" width="360" height="700" loading="lazy" alt="A title in a narrow window, with the bottom bar">
+          </div>
+        </div>
+
+        <div class="row">
+          <div class="text">
+            <h3>Seasonal, Ranking and Search</h3>
+            <p><strong>Seasonal</strong> walks through the anime of each season, new or continuing. <strong>Ranking</strong> lists the top titles overall, airing, upcoming, most popular or trending. <strong>Search</strong> covers the whole catalogue. Every card adds its title to your list with one click.</p>
+          </div>
+          <img class="shot" src="img/seasonal.webp" width="2200" height="1100" loading="lazy" alt="Seasonal chart in a wide window">
+        </div>
+
+        <div class="row flip">
+          <div class="text">
+            <h3>My Calendar</h3>
+            <p>The coming episodes of everything you watch or plan to watch, day by day, in your own time. <strong>Schedule changes</strong> names an episode that moved later, a title on a break and a week without an episode.</p>
+            <p>The same schedule can go to an <code>.ics</code> file or to a Google Calendar of its own.</p>
+          </div>
+          <img class="shot" src="img/calendar-changes.webp" width="1240" height="820" loading="lazy" alt="My Calendar with a delayed episode and a week without one above the days">
+        </div>
+
+        <div class="row">
+          <div class="text">
+            <h3>Kioku: your streaming history</h3>
+            <p><em>Kioku</em> (記憶) is Japanese for memory. It reads your history on Crunchyroll, or a Netflix or Prime Video history file, and proposes the episodes to mark, with the source and how sure each match is.</p>
+            <p>Nothing is written until you confirm. Progress never moves back, and syncing the same history again changes nothing.</p>
+          </div>
+          <img class="shot" src="img/kioku.webp" width="1240" height="820" loading="lazy" alt="Kioku with Crunchyroll, Netflix and Prime Video, and a change to review">
+        </div>
+
+        <div class="row flip">
+          <div class="text">
+            <h3>Friends</h3>
+            <p>Add people by their AniList or MyAnimeList name. See what each friend is watching, how alike your tastes are, and <strong>Your friends recommend</strong>: titles they scored 8 or more that you do not have yet.</p>
+          </div>
+          <img class="shot" src="img/friend-profile.webp" width="1240" height="820" loading="lazy" alt="The Friends tab with recommendations, and a friend's profile compared with you">
+        </div>
+
+        <div class="row">
+          <div class="text">
+            <h3>Statistics</h3>
+            <p>Titles, episodes or chapters and time, the median score beside the average, how your scores spread from 1 to 10, the genres and studios you watch most and how you score them, and the titles you completed each year.</p>
+          </div>
+          <img class="shot" src="img/stats.webp" width="1240" height="820" loading="lazy" alt="More statistics: an overview, the spread of scores and the top genres">
+        </div>
+
+        <div class="row flip">
+          <div class="text">
+            <h3>Ctrl+K, and automation</h3>
+            <p><strong>Ctrl+K</strong> jumps to any title, tab or setting and runs actions without touching the mouse.</p>
+            <ul>
+              <li>A desktop widget with the next episodes and a +1 button.</li>
+              <li>Daily or weekly backups to a folder you choose.</li>
+              <li>Background sync, reminders and a weekly summary on Monday.</li>
+              <li><code>kuro://</code> links for a Stream Deck or a hotkey tool.</li>
+            </ul>
+          </div>
+          <div class="pair">
+            <img class="shot" src="img/palette.webp" width="1240" height="820" loading="lazy" alt="The Ctrl+K palette over the posters layout">
+            <img class="shot" src="img/automation.webp" width="1240" height="820" loading="lazy" alt="Widget and automation settings">
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <section class="band alt" id="download">
+    <div class="wrap narrow">
+      <h2>Download</h2>
+      <p class="lead">Kuro is free. <span class="js-version">The latest release</span> is on GitHub.</p>
+      <div class="actions">
+        <a class="btn primary js-setup" href="https://github.com/Simdrom/kuro/releases/latest">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0-5-5m5 5 5-5M4 21h16"/></svg>
+          Download the setup
+        </a>
+        <a class="btn" href="https://github.com/Simdrom/kuro/releases/latest">All files and what is new</a>
+      </div>
+      <ol class="steps" style="margin-top:2.5rem">
+        <li><strong>Run the setup</strong><span><code>kuro-&lt;version&gt;-windows-x64-setup.exe</code> installs for your user only, without administrator rights. The <code>.zip</code> holds the same program without an installer.</span></li>
+        <li><strong>Sign in, or don't</strong><span>Press <strong>Sign in</strong> and approve Kuro in your browser. You never type your password into Kuro. Without an account, your list stays on this computer.</span></li>
+        <li><strong>Stay up to date</strong><span>Kuro tells you when a newer version is out, and never downloads one on its own. Run the new setup to update.</span></li>
+      </ol>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Already installed</th><th>The setup offers</th></tr></thead>
+          <tbody>
+            <tr><td>Nothing</td><td><strong>Install</strong>, with a Start menu shortcut and, if you want, a desktop one</td></tr>
+            <tr><td>An older version</td><td><strong>Update</strong>, listing what is new, then replacing it</td></tr>
+            <tr><td>The same version</td><td><strong>Reinstall</strong>, which repairs it</td></tr>
+            <tr><td>A newer version</td><td><strong>Go back</strong>, only if the older version can still read your lists</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="note">Your lists, settings and sessions are kept in every case. The files are not signed, so Windows may warn that the publisher is unknown; <code>SHA256SUMS</code> beside them has their checksums.</p>
+    </div>
+  </section>
+
+  <section class="band" id="privacy">
+    <div class="wrap narrow">
+      <h2>Private by design</h2>
+      <p class="lead">Kuro has no server of its own, no analytics and no ads.</p>
+      <ul>
+        <li>Your lists and settings stay in <code>%LOCALAPPDATA%\Kuro</code>; sign-in tokens in the Windows Credential Manager.</li>
+        <li>It talks only to AniList, MyAnimeList, Jikan, AnimeThemes, Apple Music search and GitHub (for new versions), and to Google Calendar and Crunchyroll once you connect them.</li>
+        <li>Google Calendar is optional, and Kuro can only reach the calendar it creates itself, never your other calendars or events.</li>
+      </ul>
+      <p>The <a href="privacy.html">privacy policy</a> explains exactly what Kuro uses and how to remove it.</p>
+    </div>
+  </section>
+
+  <section class="band alt" id="faq">
+    <div class="wrap narrow">
+      <h2>Questions</h2>
+      <p class="lead">Short answers to what people ask first.</p>
+      <details>
+        <summary>Is Kuro official?</summary>
+        <p>No. Kuro is an independent project, not affiliated with AniList, MyAnimeList, Crunchyroll, Netflix, Amazon, Google, ManGo or RocketScience IT, and built without any of their code or artwork.</p>
+      </details>
+      <details>
+        <summary>Do I need an account?</summary>
+        <p>No. Without one, Kuro keeps your list on this computer. With AniList or MyAnimeList, every change goes to your account at once, so it matches the website and your phone.</p>
+      </details>
+      <details>
+        <summary>Does it work on macOS or Linux?</summary>
+        <p>Not for now. Kuro is made for Windows, with its notifications, Credential Manager and widget.</p>
+      </details>
+      <details>
+        <summary>Is Kioku safe to use with Crunchyroll?</summary>
+        <p>Crunchyroll has no public API, so Kioku uses the one of Crunchyroll's own website, which can change or stop working, and may go against Crunchyroll's terms of use. Your password is typed into Crunchyroll's own page and never reaches Kuro. Netflix and Prime Video are file imports read on your computer.</p>
+      </details>
+      <details>
+        <summary>Why does Windows warn about an unknown publisher?</summary>
+        <p>The files are not code-signed. You can compare them with the checksums in <code>SHA256SUMS</code>, or build Kuro yourself from the source on GitHub.</p>
+      </details>
+      <details>
+        <summary>How do I report a problem or ask for a feature?</summary>
+        <p>Open an issue on <a href="https://github.com/Simdrom/kuro/issues">GitHub</a>. For a security problem, follow the <a href="https://github.com/Simdrom/kuro/blob/develop/SECURITY.md">security policy</a> instead.</p>
+      </details>
+    </div>
+  </section>
 </main>
+
+<footer class="foot">
+  <div class="wrap">
+    <p><a href="privacy.html">Privacy policy</a> · <a href="https://github.com/Simdrom/kuro">Source on GitHub</a> · <a href="https://github.com/Simdrom/kuro/releases">Releases</a> · <a href="https://github.com/Simdrom/kuro/issues">Issues</a> · <a href="es.html" lang="es" hreflang="es">Español</a></p>
+    <p>Kuro is an independent project by <a href="https://github.com/Simdrom">Simdrom</a>, not affiliated with AniList, MyAnimeList, Crunchyroll, Netflix, Amazon or Google.</p>
+  </div>
+</footer>
+
+<script src="release.js" defer></script>
 </body>
 </html>
